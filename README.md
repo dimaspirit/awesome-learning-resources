@@ -35,6 +35,13 @@
 ![price](https://img.shields.io/badge/price-Freemium-green) ![type](http://img.shields.io/badge/type-Course-blue) ![languages](https://img.shields.io/badge/languages-Arabic%2C%20English%2C%20French%2C%20German%2C%20Japanese%2C%20Korean%2C%20Portuguese%2C%20Russian%2C%20Spanish%2C%20Turkish-yellow)
 
 
+### [BotsTest](https://botstest.com/)
+
+![price](https://img.shields.io/badge/price-Free%20browsing-green) ![type](https://img.shields.io/badge/type-Learning%20paths-blue) ![languages](https://img.shields.io/badge/languages-English%2C%20Chinese-yellow)
+
+Browse robotics and embodied AI learning paths and find related models, datasets, and benchmarks.
+
+
 ### [kaggle](https://www.kaggle.com/learn)
 
 ![price](https://img.shields.io/badge/price-Free-green) ![type](http://img.shields.io/badge/type-Course-blue) ![languages](https://img.shields.io/badge/languages-English-yellow)
